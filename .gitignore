@@ -1,0 +1,15 @@
+# Office lock and temporary files
+~$*
+*.tmp
+
+# Operating system metadata
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Superseded one-slide presentation
+Apple_Passive_Reconnaissance_Threat_Intelligence/Apple_Threat_Intelligence_Executive_Brief.pptx
+
+# Third-party course handout and sample report; retained locally, not published
+Apple_Passive_Reconnaissance_Threat_Intelligence/NAD_Passive Recon Threat Intelligence Assignment.pdf
+Apple_Passive_Reconnaissance_Threat_Intelligence/PASSIVE THREAT INTEL REPORT.docx
